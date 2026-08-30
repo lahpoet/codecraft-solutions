@@ -1,16 +1,133 @@
-# React + Vite
+# CodeCraft Solutions
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Individual Assignment
 
-Currently, two official plugins are available:
+A professional two-page responsive web application developed using React JS, JavaScript, HTML and CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Description
 
-## React Compiler
+CodeCraft Solutions is a modern digital technology website designed to provide professional web development, UI/UX design and digital solutions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application consists of two main pages:
 
-## Expanding the Oxlint configuration
+- Home Page
+- Contact Page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The website is designed to be responsive and accessible on desktop, tablet and mobile devices.
+
+## Features
+
+### Home Page
+
+The Home page includes:
+
+- Responsive header and navigation menu
+- Hero section with an introduction
+- About section
+- Company statistics
+- Three professional services
+- Call-to-action section
+- Footer
+
+### Contact Page
+
+The Contact page includes:
+
+- Contact information
+- Full Name field
+- Email Address field
+- Phone Number field
+- Subject field
+- Message field
+- Submit button
+- Form validation
+- Error messages
+- Successful submission confirmation
+
+## React Requirements Demonstrated
+
+This project demonstrates the following React concepts:
+
+- Functional Components
+- JSX
+- Props
+- useState
+- useEffect
+- Form Handling
+- Component Composition
+- React Router
+
+## Reusable Components
+
+The application uses reusable components including:
+
+- Header
+- Footer
+- ServiceCard
+- Home
+- Contact
+
+The ServiceCard component uses props to display different services without repeating the same code.
+
+## Form Validation
+
+JavaScript and React event handling are used to validate the contact form.
+
+The form checks:
+
+- Full Name
+- Email Address
+- Phone Number
+- Subject
+- Message
+
+Appropriate error messages are displayed when invalid information is entered.
+
+The form uses `event.preventDefault()` so that successful submission does not refresh the page.
+
+## Responsive Design
+
+CSS media queries are used to make the website responsive across:
+
+- Desktop
+- Tablet
+- Mobile
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- React JS
+- React Router
+- Vite
+- Git
+- GitHub
+
+## Project Structure
+
+```text
+vite-project
+│
+├── public
+│   └── images
+│
+├── src
+│   ├── components
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   └── ServiceCard.jsx
+│   │
+│   ├── pages
+│   │   ├── Home.jsx
+│   │   └── Contact.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
