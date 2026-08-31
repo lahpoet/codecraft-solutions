@@ -5,10 +5,9 @@ import "./App.css";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/codecraft-solutions">
       <Routes>
         <Route path="/" element={<Home />} />
-
         <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
